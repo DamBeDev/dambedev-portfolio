@@ -1,3 +1,4 @@
+import { getCertificationImage } from "@/utils/certificationImages";
 
 export type Certification = {
   id: number;
@@ -14,7 +15,7 @@ export const getCertifications = (t: (key: string) => string): Certification[] =
     title: t("certificationsList.awsCloudFormationStarted.title"),
     provider: t("certificationsList.awsCloudFormationStarted.provider"),
     date: t("certificationsList.awsCloudFormationStarted.date"),
-    image: "./assets/certificates/AWS_CloudFormation_Getting_Started.png",
+    image: getCertificationImage("AWS_CloudFormation_Getting_Started.png"),
     alt: t("certificationsList.awsCloudFormationStarted.alt")
   },
   {
@@ -22,7 +23,7 @@ export const getCertifications = (t: (key: string) => string): Certification[] =
     title: t("certificationsList.googleProjectManagement.title"),
     provider: t("certificationsList.googleProjectManagement.provider"),
     date: t("certificationsList.googleProjectManagement.date"),
-    image: "./assets/certificates/Google_Project_Management.png",
+    image: getCertificationImage("Google_Project_Management.png"),
     alt: t("certificationsList.googleProjectManagement.alt")
   },
   {
@@ -30,7 +31,7 @@ export const getCertifications = (t: (key: string) => string): Certification[] =
     title: t("certificationsList.pythonOOPAlura.title"),
     provider: t("certificationsList.pythonOOPAlura.provider"),
     date: t("certificationsList.pythonOOPAlura.date"),
-    image: "./assets/certificates/Alura_Python_POO.png",
+    image: getCertificationImage("Alura_Python_POO.png"),
     alt: t("certificationsList.pythonOOPAlura.alt")
   },
   {
@@ -38,7 +39,7 @@ export const getCertifications = (t: (key: string) => string): Certification[] =
     title: t("certificationsList.openlabHackathon.title"),
     provider: t("certificationsList.openlabHackathon.provider"),
     date: t("certificationsList.openlabHackathon.date"),
-    image: "./assets/certificates/Damian Berrojalvis - Hackathon OpenLab.png",
+    image: getCertificationImage("Damian Berrojalvis - Hackathon OpenLab.png"),
     alt: t("certificationsList.openlabHackathon.alt")
   },
   {
@@ -46,7 +47,7 @@ export const getCertifications = (t: (key: string) => string): Certification[] =
     title: t("certificationsList.wakiHackathon.title"),
     provider: t("certificationsList.wakiHackathon.provider"),
     date: t("certificationsList.wakiHackathon.date"),
-    image: "./assets/certificates/Damian Berrojalvis - Hackathon WAKI.png",
+    image: getCertificationImage("Damian Berrojalvis - Hackathon WAKI.png"),
     alt: t("certificationsList.wakiHackathon.alt")
   },
   {
@@ -54,7 +55,7 @@ export const getCertifications = (t: (key: string) => string): Certification[] =
     title: t("certificationsList.justinaHackathon.title"),
     provider: t("certificationsList.justinaHackathon.provider"),
     date: t("certificationsList.justinaHackathon.date"),
-    image: "./assets/certificates/Damian Berrojalvis - Hackathon Justina.png",
+    image: getCertificationImage("Damian Berrojalvis - Hackathon Justina.png"),
     alt: t("certificationsList.justinaHackathon.alt")
   },
   {
@@ -62,7 +63,7 @@ export const getCertifications = (t: (key: string) => string): Certification[] =
     title: t("certificationsList.unamAndroidAppDev.title"),
     provider: t("certificationsList.unamAndroidAppDev.provider"),
     date: t("certificationsList.unamAndroidAppDev.date"),
-    image: "./assets/certificates/Certificado_Introducción_Desarrollo_Aplicaciones_Android.png",
+    image: getCertificationImage("Certificado_Introducción_Desarrollo_Aplicaciones_Android.png"),
     alt: t("certificationsList.unamAndroidAppDev.alt")
   },
   {
@@ -70,7 +71,7 @@ export const getCertifications = (t: (key: string) => string): Certification[] =
     title: t("certificationsList.unamIntermediatePython.title"),
     provider: t("certificationsList.unamIntermediatePython.provider"),
     date: t("certificationsList.unamIntermediatePython.date"),
-    image: "./assets/certificates/Certificado_Python_Intermedio_Desarrollo_Aplicaciones.png",
+    image: getCertificationImage("Certificado_Python_Intermedio_Desarrollo_Aplicaciones.png"),
     alt: t("certificationsList.unamIntermediatePython.alt")
   },
   {
@@ -78,7 +79,7 @@ export const getCertifications = (t: (key: string) => string): Certification[] =
     title: t("certificationsList.intiIntroductionToProgramming.title"),
     provider: t("certificationsList.intiIntroductionToProgramming.provider"),
     date: t("certificationsList.intiIntroductionToProgramming.date"),
-    image: "./assets/certificates/Certificado_Introducción_Programación.png",
+    image: getCertificationImage("Certificado_Introducción_Programación.png"),
     alt: t("certificationsList.intiIntroductionToProgramming.alt")
   }
 ];

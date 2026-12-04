@@ -1,6 +1,8 @@
 import { useTranslation } from "react-i18next";
 import { Badge } from "../ui/Badge";
 
+import profileImage from "@/assets/images/profile_image.png";
+
 export const About = () => {
   const { t } = useTranslation();
 
@@ -11,7 +13,7 @@ export const About = () => {
           <div>
             <img
               className="w-3xs h-3xs rounded-full shadow-[0_10px_25px_rgba(46,144,255,0.2)] border-2 border-solid border-(--metallic-blue)"
-              src="./assets/images/profile_image.png"
+              src={profileImage}
             />
           </div>
           <div>
