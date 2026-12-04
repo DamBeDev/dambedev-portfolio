@@ -16,8 +16,8 @@ body {
 }
 
 :root {
-  --bg-dark: #121212;
-  --bg-card: #1e1e1e;
+  --bg-dark: #000002;
+  --bg-card: #0c0c0f;
   --text-primary: #ffffff;
   --text-secondary: #b3b3b3;
   --primary-blue: #4e8cff;

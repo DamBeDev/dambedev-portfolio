@@ -1,3 +1,4 @@
+import { useRef } from "react";
 import { useTranslation } from "react-i18next";
 
 export default function LanguageSwitcher() {
@@ -32,14 +33,17 @@ export default function LanguageSwitcher() {
 
   const currentLanguage = languages.find((lang) => lang.code === i18n.language) || languages[0];
 
+  const detailsRef = useRef<HTMLDetailsElement>(null);
+
   const handleLanguageChange = (code: string) => {
     i18n.changeLanguage(code);
+    detailsRef.current?.removeAttribute("open");
   };
 
   return (
     <div className="relative">
 
-      <details className="group [&_summary::-webkit-details-marker]:hidden">
+      <details ref={detailsRef} className="group [&_summary::-webkit-details-marker]:hidden">
         
         <summary className="flex items-center bg-transparent gap-1 shadow-xs cursor-pointer">
           {currentLanguage.flag}

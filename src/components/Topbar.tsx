@@ -19,7 +19,7 @@ export const Topbar = () => {
         backdrop-blur-xs 
         sticky 
         top-0 
-        z-50 
+        z-100 
         border-b-2 
         border-b-(--metallic-blue) 
         border-solid 

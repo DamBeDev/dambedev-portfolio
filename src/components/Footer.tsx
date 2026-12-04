@@ -15,7 +15,7 @@ export const Footer = () => {
         border-(--metallic-blue)  
       "
     >
-      <p>&copy; 2026 DambeDev - Damian Berrojalvis</p>
+      <p>&copy; 2026 DamBeDev - Damian Berrojalvis</p>
     </footer>
   )
 }
