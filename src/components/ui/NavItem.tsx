@@ -1,11 +1,12 @@
 interface NavItemProps {
   text: string;
   href: string;
+  onClick?: () => void;
 }
 
-export const NavItem = ({ text, href }: NavItemProps) => {
+export const NavItem = ({ text, href, onClick }: NavItemProps) => {
   return (
-    <a href={href} 
+    <a href={href} onClick={onClick}
       className="
         relative
         text-base
