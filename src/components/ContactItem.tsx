@@ -11,7 +11,7 @@ export const ContactItem = ({ href, label, icon }: ContactItemProps) => {
         flex flex-col 
         items-center 
         gap-2 
-        text-lg 
+        text-sm md:text-lg 
         text-(--text-secondary) 
         no-underline 
         transition-(--transition) 

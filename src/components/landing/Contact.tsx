@@ -118,7 +118,7 @@ export const Contact = () => {
             >
               {t("contact.cta")}
             </h3>
-            <div className="mt-8 flex w-full jus gap-6">
+            <div className="mt-8 flex w-full gap-4 md:gap-6">
               {contactItems.map((item) => (
                 <ContactItem 
                   key={item.label}

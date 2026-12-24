@@ -19,7 +19,7 @@ export const About = () => {
             <p className="mb-2 color-(--text-secondary) text-lg">
               {t("about.shortDescription2")}
             </p>
-            <div className="mt-4 md:mt-8 flex gap-2 items-center justify-center">
+            <div className="mt-4 md:mt-8 flex flex-wrap md:no-wrap gap-2 items-center justify-center">
               <Badge>Django</Badge>
               <Badge>FastAPI</Badge>
               <Badge>Next.js</Badge>
